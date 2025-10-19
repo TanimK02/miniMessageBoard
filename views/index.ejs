@@ -1,0 +1,32 @@
+<html>
+
+<body>
+    <h1>
+        <%= title %>
+    </h1>
+    <nav>
+        <a href="/new">Make a new message</a>
+    </nav>
+    <div>
+        <% for (let i=0; i < messages.length; i ++ ) { %>
+            <div>
+                <div>
+                    <p>
+                        <%=messages[i].user%>
+                    </p>
+                    <p>
+                        <%=messages[i].added%>
+                    </p>
+                </div>
+                <div>
+                    <p>
+                        <%=messages[i].text%>
+                    </p>
+                </div>
+                <a href="<%=messages[i].id%>"><button>View Message</button></a>
+            </div>
+            <% } %>
+    </div>
+</body>
+
+</html>
